@@ -1,7 +1,7 @@
 // ============================================================
 //  课表数据 · 直接编辑本文件即可，无需改动 index.html
 // ============================================================
-//  已录入 4 人：吴奇乐、李佳音、姚骁航、相怡帆（2026-2027-1 学期）
+//  已录入 5 人：吴奇乐、李佳音、姚骁航、相怡帆、章（2026-2027-1 学期）
 //  要加人：复制 people 里任意一个对象，改 name / color / courses 即可。
 // ============================================================
 
@@ -143,6 +143,24 @@ window.SCHEDULE_DATA = {
         { name: "课程", day: 3, periods: [1, 4], weeks: "6", teacher: "", location: "" },
         { name: "课程", day: 1, periods: [1, 4], weeks: "7", teacher: "", location: "" },
         { name: "课程", day: 1, periods: [1, 4], weeks: "8", teacher: "", location: "" }
+      ]
+    },
+    {
+      name: "章",
+      color: "#9563df",
+      courses: [
+        { name: "高等固体力学", day: 1, periods: [3, 4], weeks: "1-3,6-16", teacher: "Siyu Liu", location: "A座310" },
+        { name: "毛泽东思想和中国特色社会主义理论体系概论", day: 1, periods: [5, 6], weeks: "3-18", teacher: "谢琰", location: "A座111" },
+        { name: "工程材料", day: 1, periods: [7, 8], weeks: "3,6-16", teacher: "吴旺青", location: "A座310" },
+        { name: "工程设计（一）", day: 1, periods: [9, 10], weeks: "5", teacher: "潘晴", location: "A座310" },
+        { name: "工程材料", day: 2, periods: [3, 4], weeks: "3,6-16", teacher: "吴旺青", location: "A座310" },
+        { name: "工程设计（一）", day: 2, periods: [5, 6], weeks: "1-12", teacher: "潘晴", location: "A座310" },
+        { name: "高等固体力学", day: 3, periods: [3, 4], weeks: "7-16", teacher: "Siyu Liu", location: "A座310" },
+        { name: "工程设计（一）", day: 3, periods: [9, 10], weeks: "1-2,4-12", teacher: "潘晴", location: "A座310" },
+        { name: "形势与政策", day: 4, periods: [5, 6], weeks: "7,11", teacher: "范帆", location: "B座114" },
+        { name: "交通运输工程学", day: 4, periods: [7, 8], weeks: "1-16", teacher: "钱博森、刘东润", location: "D座101" },
+        { name: "工程师数学（二）", day: 5, periods: [1, 2], weeks: "7,11,13,15", teacher: "吴玉锋", location: "A座310" },
+        { name: "工程师数学（二）", day: 5, periods: [7, 8], weeks: "1-16", teacher: "吴玉锋", location: "A座310" }
       ]
     }
   ]
